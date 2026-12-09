@@ -11,7 +11,7 @@ A manual safe that I converted to open with a fingerprint. It runs on batteries,
 
 ## 📚 Contents
 
-- [Purpose](#purpose)
+- [Project Description](#project-description)
 - [How it works](#operation)
 - [Technology and engineering decisions](#technology)
 - [Project structure](#structure)
@@ -21,7 +21,7 @@ A manual safe that I converted to open with a fingerprint. It runs on batteries,
 - [Authors and contributions](#authors)
 - [Future work](#future)
 
-<a id="purpose"></a>
+<a id="project-description"></a>
 ## 🎯 Project Description
 
 This was one of my first projects: turning an ordinary manual safe into a fingerprint safe. The hard part wasn't the fingerprint recognition. It was making a battery-powered device last a long time without anyone having to think about it.
